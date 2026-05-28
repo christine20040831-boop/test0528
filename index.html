@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orchestrate the Future | Multi-Agent System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="hero">
+        <h1>Orchestrate the Future.</h1>
+        <p>從一問一答，到多 Agent 協奏曲。</p>
+    </header>
+
+    <section id="pain-point" class="calculator-section">
+        <h2>痛點工時計算器</h2>
+        <input type="range" id="hours" min="1" max="100" value="40">
+        <p>浪費工時：<span id="hours-display">40</span> 小時</p>
+    </section>
+
+    <main id="simulator" class="simulator-core">
+        <h2>互動式工作流模擬器</h2>
+        <div id="canvas"></div>
+        <div id="controls">
+            <button onclick="simulate('accountant')">會計師</button>
+            <button onclick="simulate('lawyer')">律師</button>
+            <button onclick="simulate('researcher')">研究員</button>
+            <button onclick="simulate('engineer')">工程師</button>
+        </div>
+        <div id="console"></div>
+    </main>
+
+    <footer class="footer">
+        <h3>系統設計架構與 Prompt</h3>
+        <div class="code-container">
+            <pre><code>// Architecture Schema here</code></pre>
+            <button onclick="copyCode()">一鍵複製</button>
+        </div>
+        <a href="https://grenade.tw/blog/claude-skills-github-2026/">Skill 學習資源</a>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

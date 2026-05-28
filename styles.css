@@ -1,0 +1,23 @@
+:root {
+    --bg-color: #06040A;
+    --card-bg: rgba(255, 255, 255, 0.05);
+    --neon-blue: #00f3ff;
+}
+
+body {
+    background: radial-gradient(circle at 50% 50%, #0c081e, #06040a);
+    color: white;
+    font-family: sans-serif;
+    margin: 0;
+}
+
+.hero { text-align: center; padding: 100px; }
+
+.calculator-section, .simulator-core, .footer {
+    background: var(--card-bg);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--neon-blue);
+    padding: 20px;
+    margin: 20px;
+    border-radius: 15px;
+}
